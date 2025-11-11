@@ -1,30 +1,30 @@
 
 ### Hi there 👋
 
-I'm **Paras Kath**, a **Software Developer** specializing in **Data Science**, **Machine Learning**, **Generative AI**, and **Backend Development**.  
-My expertise lies in developing **innovative, scalable systems** that leverage data-driven insights to solve real-world problems and enhance operational efficiency.
+I'm **Paras Kath**, a **Software Developer** specializing in **high-scale backend systems**, **distributed search & caching**, **LLM-assisted engineering**, and **cloud-native microservices**. I **design and operate low-latency services** that **serve millions of requests** and leverage data-driven insights to solve real-world problems and enhance operational efficiency.
 
 ---
 
 ## What I Do:
-
-- 🧠 **Machine Learning & AI**: Expertise in building predictive models, time-series forecasting, NLP solutions, and leveraging LLMs to solve complex challenges.
-- 🛠 **Backend Development**: Proficient in Python, FastAPI, SQL, and creating scalable architectures for real-time decision-making.
-- 📊 **Data Science**: Passionate about extracting actionable insights through advanced analytics, with a focus on automation and workflow optimization.
-
+- ⚙️ High-scale backend & microservices: Design and run Spring Boot services on Kubernetes for 20M+ daily requests, with Memcached/Redis, NoSQL, Kafka, and strong API contracts.
+- 📡 Distributed search & caching: Optimize Apache Solr/OpenSearch read layers, introduce pattern-aware caching, and reshard clusters to keep p95 latency low even as catalogs grow.
+- 🛡 Production, CI/CD, and observability: Add PR pipelines, regression/perf gates, Kubernetes warmups, and Prometheus/Grafana/Splunk-style monitoring to keep services at 99.9%+ and easy to debug.
+- 🛰 Event-driven & Kafka: Integrate Kafka for async processing and decoupled microservices, with consumer groups and retries for reliability.
+- 🤖 LLM-assisted engineering: Use GitHub Copilot and prompt engineering to speed microservice design, JUnit/Mockito test generation, and root-cause analysis.
+- 🌐 Full-stack collaboration: Pair with Angular/front-end teams to debug API integration and reduce end-to-end latency.
 ---
 
 ## Recent Achievements:
 
-- **📈 Designed a real-time cryptocurrency analysis tool** using Python, Streamlit, and Coinbase APIs, enhancing market tracking and predictive analytics by **25%**.
-- **🤖 Built an AI-driven documentation tool** with Zephyr LLM, automating Python notebook documentation and saving **10+ hours per project**.
-- **💬 Developed a natural language SQL querying app** using LangChain, reducing database query generation time by **20%**.
-- **🚛 Streamlined last-mile delivery routes** with ML-powered clustering models, improving logistics efficiency by **20%**.
-- **📊 Built an interactive income analysis dashboard** for CRNY, aiding decision-making for over **1,000 artists**.
-- **📘 Created a role-based LMS platform** (Edumate) with React.js and Node.js, boosting user engagement by **20%**.
-- **🌾 Developed a Krushival Android app** connecting farmers directly with buyers, improving transaction efficiency by **30%**.
-- **🛰️ Achieved 96% accuracy in satellite image segmentation** using an optimized UNET model.
-- **📚 Implemented research paper classification** using LLM and GNN, reaching **72% accuracy** on the ogbn-papers100M dataset.
+- 🏬 Walmart search performance: Added pattern-aware caching and resharded Apache Solr to handle a catalog jump (CA/MX, 20M+ daily requests), cutting search p95 from 892 ms → 490 ms and browse p95 from 310 ms → 120 ms.
+- 🏥 Student mental health dashboard: Built Spring Boot + Redis services, dropped API latency from 1.2s → <500 ms for 22K+ concurrent users, and shipped on Kubernetes with monitoring + CI/CD.
+- 📣 High-QPS promotion engine: Operated a Spring Boot decisioning service at 10–15k QPS with Redis cache-aside and Kafka-driven invalidation, improving p95 decision latency by ~30% and serving 100K+ DAU.
+- 📡 Kafka-backed microservices: Integrated Kafka for async processing between services, improving throughput and decoupling in production workloads.
+- 🧵 Data aggregation pipelines: Built twice-daily pipelines to pull 12 hours of multi-source user activity, assemble feature snapshots, and publish to Kafka for analytics teams.
+- ☁️ Globalizing services: Consolidated regional systems into one Spring Boot microservice on Kubernetes, standardizing deployments and cutting maintenance costs by ~35%.
+- 🔍 Secure, observable APIs: Added JWT-based auth, request tracing, rate limiting, and Grafana/Prometheus dashboards with alerts for latency/error SLOs.
+- 🚀 Release quality automation: Introduced PR pipelines with integrated regression/perf tests and pre-deploy pod warmups to avoid cold-start latency in production.
+
 
 ---
 
@@ -38,23 +38,23 @@ Let’s discuss how we can collaborate to build impactful, cutting-edge solution
 <h2>🎓 Education</h2>
 <hr>
 <p>
-    <strong>🇺🇸 Indiana University of Bloomington</strong>
+    <strong>🇺🇸 George Mason University</strong>
     Master of Science in Computer Science
-  <em>GPA: 3.9 / 4.0</em>
+  <em>GPA: 3.7 / 4.0</em>
     <br>
-    Indiana, USA
+    Virginia, USA
     <br>
-    August 2022 - May 2024
+    August 2021 - May 2023
 </p>
 <p>
-    <strong>🇮🇳 University of Pune</strong>
+    <strong>🇮🇳 KurukShetra University</strong>
     <br>
-    Bachelor of Engineering in Computer Engineering
+    Bachelor of Engineering in Computer Science
     <em>GPA: 3.7 / 4.0</em>
     <br>
-    Pune, India
+    Haryana, India
     <br>
-    August 2018 - June 2022
+    August 2015 - June 2019
 </p>
 <!-- <summary>
   <h2>🛠️ Technical Skills</h2>
